@@ -14,10 +14,10 @@ while True:
     for device in c.Win32_USBHub():
         current_devices.add(device.DeviceID)
 
-    # Newly connected devices
+    
     connected = current_devices - previous_devices
 
-    # Removed devices
+
     removed = previous_devices - current_devices
 
     for device in connected:
